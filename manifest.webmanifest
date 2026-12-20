@@ -1,0 +1,10 @@
+{
+  "name": "AIVANTA AI",
+  "short_name": "AIVANTA",
+  "description": "Your AI. Your possibilities.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e1324",
+  "theme_color": "#101426",
+  "icons": []
+}
